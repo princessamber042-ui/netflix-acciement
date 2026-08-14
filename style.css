@@ -1,0 +1,213 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #000;
+    color: #fff;
+}
+
+header {
+    background: linear-gradient(90deg, #e50914, #b81d24);
+    padding: 12px 40px;
+    text-align: center;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.hero {
+    background: url('https://aldianews.com/sites/default/files/articles/619306-bg-full-netflix-grid-v2.desktop.jpg') no-repeat center center/cover;
+    height: 500px;
+    text-align: center;
+    padding-top: 100px;
+    box-shadow: inset 0 0 0 2000px rgba(0,0,0,0.6);
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.hero h2 {
+    font-size: 24px;
+    font-weight: 400;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+form {
+    margin-top: 20px;
+}
+
+input[type="email"] {
+    padding: 15px;
+    width: 350px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px 0 0 4px;
+}
+
+button {
+    padding: 15px 25px;
+    font-size: 18px;
+    background-color: #e50914;
+    color: white;
+    border: none;
+    border-radius: 0 4px 4px 0;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #f40612;
+}
+
+section {
+    padding: 50px 40px;
+    border-top: 8px solid #222;
+}
+
+.trending {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.poster {
+    width: 200px;
+    border-radius: 5px;
+    transition: transform 0.3s;
+}
+.poster:hover {
+    transform: scale(1.1);
+}
+
+.reasons {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    gap: 20px;
+}
+.reasons div {
+    width: 22%;
+    background: #1a1a1a;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.faq h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+.faq ul {
+    list-style: none;
+    padding: 0;
+    width: 60%;
+    margin: auto;
+}
+.faq li {
+    background: #303030;
+    margin: 8px 0;
+    padding: 20px;
+    font-size: 20px;
+    cursor: pointer;
+}
+.faq li:hover {
+    background: #444;
+}
+/* ========== FAQ SECTION NETFLIX STYLE ========== */
+.faq {
+    background: #000;
+    color: white;
+    padding: 70px 12%;
+    border-top: 8px solid #222;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+.faq h2 {
+    font-size: 50px;
+    text-align: center;
+    margin-bottom: 40px;
+    font-weight: 500;
+}
+
+.faq details {
+    background: #303030;
+    margin: 8px auto;
+    max-width: 815px;
+    transition: background 0.3s ease;
+}
+
+.faq details:hover {
+    background: #414141; /* hover پر تھوڑا ہلکا ہو جائے */
+}
+
+.faq summary {
+    padding: 24px 30px;
+    font-size: 26px;
+    font-weight: 400;
+    cursor: pointer;
+    list-style: none; /* default تیر ہٹا دیا */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* + کا نشان دائیں طرف */
+.faq summary::after {
+    content: '+';
+    font-size: 50px;
+    font-weight: 200;
+    transition: transform 0.2s;
+}
+
+/* کھلنے پر × بن جائے */
+.faq details[open] summary::after {
+    content: '×';
+}
+
+.faq p {
+    padding: 0 30px 30px 30px;
+    font-size: 22px;
+    font-weight: 400;
+    border-top: 1px solid #000;
+    line-height: 1.6;
+    color: #e5e5e5;
+}
+
+@media (max-width: 950px) {
+   .faq h2 {
+        font-size: 40px;
+    }
+   .faq summary {
+        font-size: 20px;
+        padding: 18px 20px;
+    }
+   .faq summary::after {
+        font-size: 40px;
+    }
+   .faq p {
+        font-size: 18px;
+        padding: 0 20px 20px 20px;
+    }
+}
+
+footer {
+    padding: 40px;
+    color: #757575;
+    font-size: 14px;
+}
+footer ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+}
+footer a {
+    color: #757575;
+    text-decoration: none;
+    margin-right: 30px;
+    line-height: 2;
+}
+footer a:hover {
+    text-decoration: underline;
+}
